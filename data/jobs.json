@@ -1,0 +1,29 @@
+[
+  {
+    "job_id": "J001",
+    "title": "Backend Developer Intern",
+    "company": "TechSoft Türkiye",
+    "location": "Istanbul",
+    "work_mode": "Hybrid",
+    "required_skills": ["Python", "FastAPI", "SQL", "Git", "Docker"],
+    "description": "We are looking for a backend developer intern who can help us build REST APIs using Python and FastAPI. Knowledge of SQL databases, Git, and Docker is preferred."
+  },
+  {
+    "job_id": "J002",
+    "title": "Frontend Developer Intern",
+    "company": "WebNova",
+    "location": "Remote",
+    "work_mode": "Remote",
+    "required_skills": ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+    "description": "We are looking for a frontend intern who has experience with modern web technologies such as React and Next.js. The candidate will work on responsive user interfaces."
+  },
+  {
+    "job_id": "J003",
+    "title": "Data Science Intern",
+    "company": "DataLab Istanbul",
+    "location": "Istanbul",
+    "work_mode": "Onsite",
+    "required_skills": ["Python", "Machine Learning", "Pandas", "Scikit-learn", "Statistics"],
+    "description": "The intern will work on data cleaning, model training, and evaluation tasks. Experience with Python, Pandas, Scikit-learn, and basic statistics is expected."
+  }
+]

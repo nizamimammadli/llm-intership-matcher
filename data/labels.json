@@ -1,0 +1,47 @@
+[
+  {
+    "student_id": "S001",
+    "job_id": "J001",
+    "true_label": "Good Match"
+  },
+  {
+    "student_id": "S001",
+    "job_id": "J002",
+    "true_label": "Poor Match"
+  },
+  {
+    "student_id": "S001",
+    "job_id": "J003",
+    "true_label": "Medium Match"
+  },
+  {
+    "student_id": "S002",
+    "job_id": "J001",
+    "true_label": "Poor Match"
+  },
+  {
+    "student_id": "S002",
+    "job_id": "J002",
+    "true_label": "Good Match"
+  },
+  {
+    "student_id": "S002",
+    "job_id": "J003",
+    "true_label": "Poor Match"
+  },
+  {
+    "student_id": "S003",
+    "job_id": "J001",
+    "true_label": "Medium Match"
+  },
+  {
+    "student_id": "S003",
+    "job_id": "J002",
+    "true_label": "Poor Match"
+  },
+  {
+    "student_id": "S003",
+    "job_id": "J003",
+    "true_label": "Good Match"
+  }
+]

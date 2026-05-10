@@ -1,0 +1,35 @@
+[
+  {
+    "student_id": "S001",
+    "name": "Student A",
+    "department": "Computer Engineering",
+    "year": 3,
+    "skills": ["Python", "FastAPI", "SQL", "Git", "REST API"],
+    "projects": ["Backend API for an internship platform", "Database project with SQL"],
+    "preferred_location": "Istanbul",
+    "preferred_work_mode": "Hybrid",
+    "career_interest": "Backend Development"
+  },
+  {
+    "student_id": "S002",
+    "name": "Student B",
+    "department": "Software Engineering",
+    "year": 2,
+    "skills": ["HTML", "CSS", "JavaScript", "React", "Next.js"],
+    "projects": ["Personal portfolio website", "E-commerce frontend project"],
+    "preferred_location": "Remote",
+    "preferred_work_mode": "Remote",
+    "career_interest": "Frontend Development"
+  },
+  {
+    "student_id": "S003",
+    "name": "Student C",
+    "department": "Computer Engineering",
+    "year": 4,
+    "skills": ["Python", "Machine Learning", "Pandas", "Scikit-learn", "Data Visualization"],
+    "projects": ["Calorie prediction model", "Data analysis notebook"],
+    "preferred_location": "Istanbul",
+    "preferred_work_mode": "Onsite",
+    "career_interest": "Data Science"
+  }
+]
